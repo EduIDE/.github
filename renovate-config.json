@@ -242,7 +242,7 @@
 
     {
       "description": "Eclipse Theia is a monorepo Renovate does not know about - these must move as one, majors included.",
-      "matchPackageNames": ["@theia/**", "@eclipse-theia/**", "@eclipse-theiacloud/**"],
+      "matchPackageNames": ["@theia/**", "@eclipse-theia/**"],
       "groupName": "eclipse theia",
       "groupSlug": "theia",
       "dependencyDashboardApproval": true,
@@ -250,7 +250,7 @@
     },
     {
       "description": "First-party EduIDE artifacts follow our own release train - no supply-chain quarantine.",
-      "matchPackageNames": ["ghcr.io/eduide/**", "theiacloud/**", "/^eduide\\//i"],
+      "matchPackageNames": ["ghcr.io/eduide/**", "/^eduide\\//i"],
       "minimumReleaseAge": null,
       "addLabels": ["eduide"]
     }
