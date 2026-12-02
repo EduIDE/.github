@@ -20,10 +20,12 @@
   "timezone": "Europe/Berlin",
   "schedule": ["* 0-6 * * 1"],
 
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Renovate Dependency Dashboard",
-  "dependencyDashboardLabels": ["dependencies", "renovate"],
-  "dependencyDashboardOSVVulnerabilitySummary": "unresolved",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Renovate Dependency Dashboard",
+    "labels": ["dependencies", "renovate"],
+    "osvVulnerabilitySummary": "unresolved"
+  },
 
   "labels": ["dependencies"],
   "semanticCommits": "enabled",
