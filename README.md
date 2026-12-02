@@ -174,6 +174,24 @@ weaken its own scan; changes to them take effect after they are merged.
 
 To bump gitleaks, change `GITLEAKS_VERSION` and `GITLEAKS_SHA256` together.
 
+### `dependency-review.yml`
+
+Fails a pull request that introduces a dependency with a known advisory of the given severity or above.
+
+```yaml
+jobs:
+  dependency-review:
+    uses: EduIDE/.github/.github/workflows/dependency-review.yml@main
+    with:
+      # Accepted risks. Say why, and remove an id once a fixed version can be used.
+      allow-ghsas: GHSA-xxxx-xxxx-xxxx, GHSA-yyyy-yyyy-yyyy
+```
+
+| Input | Default | Meaning |
+|---|---|---|
+| `fail-on-severity` | `high` | Lowest severity that fails the check |
+| `allow-ghsas` | empty | Comma-separated GHSA ids the check accepts. Use it only for an advisory that no usable version fixes, and record the reason in the calling workflow |
+
 ## Action pinning
 
 Every third-party action in this repo is pinned by commit SHA with the tag in a
